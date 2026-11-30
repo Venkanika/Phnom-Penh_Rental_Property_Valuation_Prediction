@@ -1,0 +1,10 @@
+[theme]
+base = "light"
+primaryColor = "#0F766E"            # deep teal accent (5.4:1 contrast on white)
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6F8"
+textColor = "#0F172A"               # slate-900
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"

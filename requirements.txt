@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn>=1.2
+xgboost
+statsmodels
+joblib
+streamlit>=1.50

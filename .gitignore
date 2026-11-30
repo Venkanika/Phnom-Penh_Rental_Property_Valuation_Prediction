@@ -1,0 +1,10 @@
+# Python cache files (Python creates these automatically)
+__pycache__/
+*.pyc
+
+# Virtual environment folder (each person makes their own)
+venv/
+.venv/
+
+# VS Code personal settings
+.vscode/

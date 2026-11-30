@@ -1,0 +1,664 @@
+Bathrooms,Bedrooms,District,Area_Sqm,Furnishing,Category,Price
+1,1,Boeng Keng Kang,37,Furnished,Apartment,250
+1,1,Boeng Keng Kang,28,Furnished,Studio,250
+1,1,Boeng Keng Kang,29,Furnished,Studio,250
+1,1,Boeng Keng Kang,38,Furnished,Apartment,250
+1,1,Boeng Keng Kang,38,Unknown,Apartment,250
+1,1,Boeng Keng Kang,35,Unknown,Apartment,260
+1,1,Boeng Keng Kang,37,Unknown,Condo,270
+1,1,Boeng Keng Kang,23,Furnished,Apartment,280
+1,1,Boeng Keng Kang,50,Furnished,Apartment,300
+1,1,Boeng Keng Kang,65,Furnished,Apartment,300
+1,2,Boeng Keng Kang,50,Furnished,Apartment,300
+1,1,Boeng Keng Kang,60,Furnished,Apartment,300
+1,1,Boeng Keng Kang,45,Furnished,Apartment,300
+1,1,Boeng Keng Kang,85,Furnished,Apartment,300
+1,1,Boeng Keng Kang,55,Furnished,Apartment,300
+1,1,Boeng Keng Kang,55,Furnished,Apartment,300
+2,1,Boeng Keng Kang,50,Furnished,Serviced Apartment,300
+1,1,Boeng Keng Kang,45,Furnished,Apartment,300
+1,1,Boeng Keng Kang,45,Furnished,Apartment,300
+1,1,Boeng Keng Kang,50,Furnished,Apartment,300
+1,1,Boeng Keng Kang,35,Furnished,Studio,300
+1,1,Boeng Keng Kang,35,Furnished,Condo,300
+4,5,Boeng Keng Kang,105,Unknown,Villa,1800
+11,11,Boeng Keng Kang,112,Unknown,Villa,2000
+4,5,Boeng Keng Kang,105,Unknown,Villa,2200
+6,5,Boeng Keng Kang,251.6,Unknown,Villa,2200
+6,5,Boeng Keng Kang,540,Unknown,Villa,2500
+9,10,Boeng Keng Kang,300,Unknown,Villa,2500
+6,4,Boeng Keng Kang,576,Furnished,Villa,2500
+9,7,Boeng Keng Kang,600,Furnished,Villa,2500
+5,16,Boeng Keng Kang,600,Unknown,Villa,2500
+6,6,Boeng Keng Kang,234,Unknown,Villa,2800
+11,10,Boeng Keng Kang,240,Unknown,Villa,3000
+11,10,Boeng Keng Kang,420,Unknown,Villa,3000
+7,5,Boeng Keng Kang,375,Furnished,Villa,3000
+9,9,Boeng Keng Kang,352,Unknown,Villa,3000
+4,10,Boeng Keng Kang,459,Unknown,Villa,3000
+7,5,Boeng Keng Kang,260,Furnished,Villa,3000
+7,6,Boeng Keng Kang,280,Furnished,Villa,3200
+6,6,Boeng Keng Kang,280,Unknown,Villa,3200
+8,9,Boeng Keng Kang,400,Unknown,Villa,3300
+9,9,Boeng Keng Kang,352,Unknown,Villa,3300
+6,6,Boeng Keng Kang,168,Unknown,Villa,3500
+1,2,Boeng Keng Kang,68,Unknown,Shophouse,450
+1,3,Boeng Keng Kang,64,Unknown,Shophouse,450
+1,2,Boeng Keng Kang,68,Unknown,Shophouse,450
+6,5,Boeng Keng Kang,64,Unknown,Shophouse,500
+2,1,Boeng Keng Kang,80,Unknown,Shophouse,500
+5,4,Boeng Keng Kang,64,Unknown,Shophouse,500
+1,1,Boeng Keng Kang,65,Unknown,Shophouse,500
+4,3,Boeng Keng Kang,64,Unknown,Shophouse,500
+5,4,Boeng Keng Kang,64,Unknown,Shophouse,550
+5,4,Boeng Keng Kang,64,Unknown,Shophouse,550
+1,2,Boeng Keng Kang,56,Unknown,Shophouse,550
+2,2,Boeng Keng Kang,124,Unknown,Shophouse,550
+5,4,Boeng Keng Kang,64,Unknown,Shophouse,600
+4,3,Boeng Keng Kang,64,Unknown,Shophouse,600
+2,1,Boeng Keng Kang,90,Unknown,Shophouse,600
+5,5,Boeng Keng Kang,64,Unknown,Shophouse,600
+3,4,Boeng Keng Kang,100,Unknown,Shophouse,600
+2,1,Boeng Keng Kang,120,Unknown,Shophouse,600
+3,5,Boeng Keng Kang,72,Unknown,Shophouse,600
+4,5,Boeng Keng Kang,64,Unknown,Shophouse,600
+2,1,Boeng Keng Kang,51.6,Unknown,Shophouse,650
+2,2,Boeng Keng Kang,84,Unknown,Shophouse,650
+4,3,Boeng Keng Kang,120,Furnished,Flat,600
+1,1,Chamkarmon,49,Unknown,Apartment,230
+1,1,Chamkarmon,35,Furnished,Apartment,250
+1,1,Chamkarmon,40,Furnished,Apartment,250
+1,1,Chamkarmon,38,Furnished,Condo,250
+1,1,Chamkarmon,60,Furnished,Apartment,250
+1,1,Chamkarmon,38,Furnished,Apartment,250
+1,1,Chamkarmon,30,Furnished,Apartment,250
+1,1,Chamkarmon,30,Furnished,Apartment,250
+1,1,Chamkarmon,30,Furnished,Apartment,250
+1,1,Chamkarmon,30,Furnished,Apartment,250
+1,1,Chamkarmon,30,Furnished,Apartment,250
+1,1,Chamkarmon,30,Furnished,Studio,250
+1,1,Chamkarmon,60,Furnished,Apartment,250
+1,1,Chamkarmon,60,Furnished,Apartment,250
+1,1,Chamkarmon,45,Furnished,Apartment,250
+1,1,Chamkarmon,30,Furnished,Apartment,250
+2,1,Chamkarmon,50,Unknown,Apartment,250
+1,1,Chamkarmon,35,Unknown,Apartment,250
+1,1,Chamkarmon,50,Furnished,Apartment,250
+2,2,Chamkarmon,90,Furnished,Apartment,250
+1,2,Chamkarmon,85,Furnished,Apartment,420
+1,1,Chamkarmon,40,Furnished,Apartment,400
+2,2,Chamkarmon,70,Furnished,Condo,700
+1,2,Chamkarmon,90,Furnished,Condo,700
+1,1,Chamkarmon,40,Furnished,Condo,450
+2,3,Chamkarmon,128,Furnished,Condo,1000
+1,1,Chamkarmon,105,Furnished,Condo,750
+2,2,Chamkarmon,79,Furnished,Apartment,450
+3,4,Chamkarmon,130,Furnished,Apartment,1000
+1,1,Chamkarmon,60,Furnished,Apartment,500
+1,1,Chamkarmon,40,Furnished,Apartment,400
+2,2,Chamkarmon,96,Furnished,Condo,700
+1,1,Chamkarmon,52,Furnished,Condo,450
+2,2,Chamkarmon,120,Furnished,Apartment,650
+2,2,Chamkarmon,90,Furnished,Apartment,700
+1,1,Chamkarmon,64,Furnished,Condo,500
+1,1,Chamkarmon,60,Furnished,Apartment,700
+1,1,Chamkarmon,51,Furnished,Condo,400
+3,3,Chamkarmon,250,Furnished,Penthouse,2200
+3,3,Chamkarmon,150,Furnished,Apartment,900
+4,3,Chamkarmon,200,Furnished,Apartment,1300
+3,3,Chamkarmon,300,Furnished,Penthouse,2500
+2,2,Chamkarmon,90,Furnished,Apartment,450
+1,1,Chamkarmon,50,Furnished,Apartment,300
+1,1,Chamkarmon,50,Furnished,Condo,380
+3,2,Chamkarmon,200,Unknown,Villa,800
+4,3,Chamkarmon,84,Unknown,Villa,850
+2,2,Chamkarmon,64,Unknown,Villa,1000
+3,2,Chamkarmon,195,Unknown,Villa,1100
+5,4,Chamkarmon,112,Unknown,Villa,1200
+7,6,Chamkarmon,160,Unknown,Villa,1300
+4,3,Chamkarmon,80,Furnished,Villa,1400
+6,5,Chamkarmon,150,Unknown,Villa,1500
+3,3,Chamkarmon,110,Furnished,Villa,1500
+9,8,Chamkarmon,120,Furnished,Villa,1500
+7,5,Chamkarmon,110.5,Semi-furnished,Villa,1500
+5,4,Chamkarmon,70,Semi-furnished,Villa,1500
+5,5,Chamkarmon,156,Furnished,Villa,1600
+1,2,Chamkarmon,76,Unknown,Shophouse,400
+2,1,Chamkarmon,90,Unknown,Shophouse,550
+2,1,Chamkarmon,144,Unknown,Shophouse,600
+1,1,Chamkarmon,63,Unknown,Shophouse,650
+5,5,Chamkarmon,64,Unknown,Shophouse,650
+4,4,Chamkarmon,80,Unknown,Shophouse,650
+1,2,Chamkarmon,80,Furnished,Flat,300
+6,5,Chamkarmon,64,Furnished,Flat,500
+5,4,Chamkarmon,64,Unknown,Flat,650
+3,5,Chamkarmon,63,Unknown,Flat,900
+4,3,Chamkarmon,112,Unknown,Flat,950
+8,10,Chamkarmon,100,Unknown,Flat,1000
+5,5,Chamkarmon,135,Unknown,Flat,1000
+1,1,Chbar Ampov,30,Furnished,Condo,300
+1,1,Chbar Ampov,30,Furnished,Condo,300
+1,1,Chbar Ampov,30,Furnished,Condo,300
+1,1,Chbar Ampov,44,Furnished,Condo,300
+1,1,Chbar Ampov,28,Furnished,Studio,320
+1,1,Chbar Ampov,30,Furnished,Condo,330
+1,1,Chbar Ampov,34,Furnished,Condo,350
+1,1,Chbar Ampov,40,Furnished,Studio,350
+1,1,Chbar Ampov,42,Unknown,Studio,350
+1,1,Chbar Ampov,27,Furnished,Condo,350
+1,1,Chbar Ampov,37,Furnished,Studio,350
+1,1,Chbar Ampov,37,Furnished,Condo,350
+1,1,Chbar Ampov,40,Furnished,Condo,350
+1,1,Chbar Ampov,37,Furnished,Condo,370
+1,1,Chbar Ampov,37,Furnished,Condo,380
+1,1,Chbar Ampov,23,Furnished,Condo,380
+1,1,Chbar Ampov,37,Furnished,Studio,380
+1,1,Chbar Ampov,40,Furnished,Studio,400
+1,1,Chbar Ampov,37,Furnished,Studio,400
+1,1,Chbar Ampov,40,Furnished,Studio,400
+1,1,Chbar Ampov,40,Furnished,Studio,400
+1,1,Chbar Ampov,40,Furnished,Studio,400
+1,1,Chbar Ampov,44,Furnished,Studio,400
+2,2,Chbar Ampov,60,Furnished,Condo,500
+2,2,Chbar Ampov,85,Furnished,Condo,650
+1,2,Chbar Ampov,60,Furnished,Condo,450
+2,2,Chbar Ampov,60,Furnished,Condo,500
+2,2,Chbar Ampov,213,Furnished,Serviced Apartment,1300
+5,4,Chbar Ampov,169,Furnished,Condo,2000
+1,1,Chbar Ampov,40,Furnished,Condo,600
+1,1,Chbar Ampov,53,Furnished,Condo,500
+2,2,Chbar Ampov,213,Furnished,Serviced Apartment,1300
+1,3,Chbar Ampov,91,Furnished,Condo,900
+1,2,Chbar Ampov,46,Furnished,Condo,450
+2,2,Chbar Ampov,213,Furnished,Serviced Apartment,1300
+1,2,Chbar Ampov,44,Furnished,Condo,550
+1,2,Chbar Ampov,74,Furnished,Condo,800
+1,1,Chbar Ampov,53,Furnished,Condo,600
+2,3,Chbar Ampov,101,Furnished,Condo,1400
+4,3,Chbar Ampov,38,Unknown,Villa,400
+4,3,Chbar Ampov,37,Furnished,Villa,550
+7,6,Chbar Ampov,160,Unknown,Villa,600
+5,4,Chbar Ampov,37,Semi-furnished,Villa,600
+3,5,Chbar Ampov,60,Semi-furnished,Villa,650
+4,3,Chbar Ampov,38,Unknown,Villa,700
+5,4,Chbar Ampov,67,Unknown,Villa,800
+5,4,Chbar Ampov,86.7,Unknown,Villa,800
+5,4,Chbar Ampov,62.4,Unknown,Villa,800
+4,3,Chbar Ampov,38,Unknown,Villa,800
+5,4,Chbar Ampov,60,Unknown,Villa,800
+5,4,Chbar Ampov,70,Furnished,Villa,850
+5,4,Chbar Ampov,70,Furnished,Villa,850
+5,4,Chbar Ampov,60,Furnished,Villa,850
+5,4,Chbar Ampov,71.4,Semi-furnished,Shophouse,400
+5,4,Chbar Ampov,50.4,Semi-furnished,Shophouse,450
+3,2,Chbar Ampov,31.5,Furnished,Shophouse,500
+5,4,Chbar Ampov,50.4,Semi-furnished,Shophouse,500
+5,4,Chbar Ampov,50.4,Furnished,Shophouse,540
+5,4,Chbar Ampov,50.4,Unknown,Shophouse,550
+5,4,Chbar Ampov,42,Furnished,Shophouse,550
+5,4,Chbar Ampov,42,Furnished,Shophouse,600
+5,4,Chbar Ampov,50.4,Semi-furnished,Shophouse,600
+5,4,Chbar Ampov,42,Furnished,Shophouse,600
+3,2,Chbar Ampov,64,Semi-furnished,Flat,300
+5,4,Chbar Ampov,81,Unfurnished,Flat,400
+5,4,Chbar Ampov,81,Unfurnished,Flat,400
+6,4,Chbar Ampov,354,Furnished,Flat,1600
+5,4,Chbar Ampov,42,Unknown,Link House,390
+3,2,Chbar Ampov,38.2,Furnished,Link House,400
+4,3,Chbar Ampov,38.2,Furnished,Link House,450
+5,4,Chbar Ampov,250,Unknown,House,500
+1,1,Chroy Changvar,68,Furnished,Condo,230
+1,1,Chroy Changvar,33,Furnished,Studio,250
+1,1,Chroy Changvar,27,Unknown,Studio,250
+1,1,Chroy Changvar,28,Furnished,Studio,280
+1,1,Chroy Changvar,73,Furnished,Condo,300
+1,1,Chroy Changvar,34,Furnished,Condo,300
+1,1,Chroy Changvar,42,Furnished,Condo,300
+1,2,Chroy Changvar,56,Furnished,Condo,300
+1,2,Chroy Changvar,56,Furnished,Condo,315
+1,2,Chroy Changvar,56,Furnished,Condo,320
+1,1,Chroy Changvar,30,Furnished,Studio,320
+1,1,Chroy Changvar,45,Furnished,Apartment,350
+1,1,Chroy Changvar,56,Furnished,Condo,350
+1,1,Chroy Changvar,45,Furnished,Apartment,350
+1,1,Chroy Changvar,50,Furnished,Condo,350
+2,1,Chroy Changvar,50,Semi-furnished,Apartment,350
+1,1,Chroy Changvar,45,Semi-furnished,Condo,350
+1,1,Chroy Changvar,59,Furnished,Condo,350
+1,1,Chroy Changvar,47,Furnished,Studio,350
+1,1,Chroy Changvar,48,Furnished,Studio,350
+1,1,Chroy Changvar,45,Furnished,Condo,350
+1,1,Chroy Changvar,33,Unknown,Condo,350
+1,1,Chroy Changvar,50,Furnished,Apartment,350
+1,2,Chroy Changvar,56,Semi-furnished,Condo,350
+2,2,Chroy Changvar,90,Furnished,Apartment,400
+4,3,Chroy Changvar,117,Furnished,Villa,400
+4,3,Chroy Changvar,45,Unknown,Villa,400
+3,3,Chroy Changvar,120,Furnished,Villa,500
+4,4,Chroy Changvar,77,Unknown,Villa,600
+3,3,Chroy Changvar,60,Furnished,Villa,600
+3,3,Chroy Changvar,60,Furnished,Villa,600
+5,4,Chroy Changvar,96,Semi-furnished,Villa,700
+3,3,Chroy Changvar,80,Furnished,Villa,750
+5,4,Chroy Changvar,72,Unknown,Villa,750
+5,4,Chroy Changvar,96,Unknown,Villa,750
+4,4,Chroy Changvar,77,Unknown,Villa,750
+5,4,Chroy Changvar,60,Unknown,Shophouse,300
+5,4,Chroy Changvar,50.4,Unknown,Shophouse,400
+2,2,Chroy Changvar,64,Unknown,Shophouse,400
+5,4,Chroy Changvar,61,Semi-furnished,Shophouse,450
+5,4,Chroy Changvar,72,Unknown,Shophouse,450
+5,4,Chroy Changvar,61,Unfurnished,Shophouse,500
+6,5,Chroy Changvar,75.6,Unfurnished,Shophouse,500
+5,4,Chroy Changvar,72,Unfurnished,Shophouse,550
+6,5,Chroy Changvar,75.6,Semi-furnished,Shophouse,550
+6,5,Chroy Changvar,75.6,Unfurnished,Shophouse,550
+5,4,Chroy Changvar,67.2,Unfurnished,Shophouse,550
+5,4,Chroy Changvar,75.6,Furnished,Shophouse,580
+5,5,Chroy Changvar,63,Unknown,Shophouse,600
+5,4,Chroy Changvar,63,Furnished,Flat,500
+5,4,Chroy Changvar,58.5,Unknown,Link House,400
+4,3,Chroy Changvar,50,Semi-furnished,Link House,500
+4,3,Chroy Changvar,49.2,Furnished,Link House,300
+6,5,Chroy Changvar,75.6,Unfurnished,Shophouse,600
+6,5,Chroy Changvar,75.6,Unfurnished,Shophouse,600
+5,4,Chroy Changvar,75.6,Semi-furnished,Shophouse,600
+6,5,Chroy Changvar,67.2,Unfurnished,Shophouse,600
+6,5,Chroy Changvar,75.6,Semi-furnished,Shophouse,600
+6,5,Chroy Changvar,75.6,Unfurnished,Shophouse,600
+5,4,Chroy Changvar,81,Unfurnished,Shophouse,600
+5,4,Chroy Changvar,81,Unfurnished,Shophouse,600
+6,5,Chroy Changvar,81,Unfurnished,Shophouse,600
+1,1,Dangkao,56,Furnished,Apartment,391
+3,2,Dangkao,49,Furnished,House,200
+3,2,Dangkao,65.1,Furnished,House,250
+3,2,Dangkao,73.6,Unknown,Flat,300
+4,3,Dangkao,69,Unfurnished,Link House,350
+6,5,Dangkao,100.8,Unfurnished,Shophouse,400
+4,3,Dangkao,69.3,Unfurnished,Link House,400
+5,4,Dangkao,66,Unknown,Villa,400
+2,4,Dangkao,72,Unknown,Twin Villa,420
+5,4,Dangkao,58.8,Semi-furnished,Flat,430
+4,3,Dangkao,69,Unfurnished,Link House,450
+4,3,Dangkao,69,Semi-furnished,Link House,450
+3,3,Dangkao,49.5,Unknown,Villa,450
+3,3,Dangkao,49.5,Unknown,Villa,500
+3,3,Dangkao,68.5,Unfurnished,Twin Villa,550
+3,3,Dangkao,49.5,Unknown,Villa,550
+5,4,Dangkao,60,Unfurnished,Link House,600
+3,3,Dangkao,49.5,Furnished,Link House,650
+6,5,Dangkao,65.6,Unfurnished,Shophouse,750
+4,4,Dangkao,92,Furnished,Villa,800
+5,5,Dangkao,65.6,Unknown,Shophouse,800
+5,4,Dangkao,60,Unknown,Link House,800
+5,4,Dangkao,72,Furnished,Twin Villa,1500
+5,4,Dangkao,72,Furnished,Twin Villa,1500
+6,5,Dangkao,90,Furnished,Twin Villa,1300
+7,6,Dangkao,270.4,Furnished,Villa,7500
+5,4,Dangkao,72,Furnished,Twin Villa,1200
+5,4,Dangkao,72,Furnished,Twin Villa,1500
+5,4,Dangkao,72,Furnished,Twin Villa,1000
+4,4,Dangkao,92,Furnished,Villa,950
+7,6,Dangkao,161.7,Furnished,Villa,2500
+5,4,Dangkao,60,Furnished,Link House,900
+5,4,Dangkao,61.5,Furnished,Twin Villa,1350
+4,4,Dangkao,96,Furnished,Villa,1299
+6,4,Dangkao,135.4,Furnished,Villa,2900
+6,5,Dangkao,190,Furnished,Villa,2000
+3,3,Dangkao,68.8,Furnished,Villa,1500
+6,4,Dangkao,135.4,Furnished,Villa,2800
+6,6,Dangkao,135.4,Furnished,Villa,4500
+5,4,Dangkao,110.4,Furnished,Villa,2000
+5,4,Dangkao,72,Furnished,Twin Villa,1500
+5,4,Dangkao,60,Furnished,Link House,1200
+9,8,Dangkao,196,Furnished,Villa,6200
+6,5,Dangkao,228,Furnished,Villa,4000
+5,4,Dangkao,90,Furnished,Twin Villa,2000
+6,5,Dangkao,90,Furnished,Twin Villa,1700
+5,4,Dangkao,151.2,Unknown,Shophouse,2500
+1,2,7 Makara,90,Semi-furnished,Apartment,250
+1,1,7 Makara,33,Furnished,Apartment,280
+1,1,7 Makara,38,Furnished,Apartment,280
+1,1,7 Makara,40,Furnished,Condo,300
+1,1,7 Makara,33,Furnished,Apartment,300
+1,1,7 Makara,50,Furnished,Apartment,300
+1,1,7 Makara,45,Furnished,Serviced Apartment,300
+1,1,7 Makara,40,Furnished,Apartment,320
+1,1,7 Makara,34,Furnished,Apartment,320
+1,1,7 Makara,41,Furnished,Apartment,330
+1,1,7 Makara,70,Furnished,Apartment,350
+1,1,7 Makara,35,Furnished,Apartment,350
+1,1,7 Makara,70,Furnished,Apartment,350
+1,1,7 Makara,35,Furnished,Apartment,350
+1,1,7 Makara,39,Furnished,Studio,350
+1,1,7 Makara,35,Furnished,Condo,350
+1,1,7 Makara,35,Furnished,Apartment,350
+1,2,7 Makara,45,Unknown,Flat,250
+2,3,7 Makara,63,Unfurnished,Shophouse,430
+1,1,7 Makara,47,Furnished,Flat,500
+3,3,7 Makara,264,Furnished,Flat House,700
+1,2,7 Makara,64,Semi-furnished,House,700
+2,2,7 Makara,130,Furnished,House,800
+3,2,7 Makara,80,Semi-furnished,House,800
+2,3,7 Makara,64,Unfurnished,Flat House,800
+2,2,7 Makara,80,Unknown,Shophouse,800
+2,2,7 Makara,120,Furnished,House,850
+2,3,7 Makara,141,Semi-furnished,Shophouse,1200
+3,3,7 Makara,128,Unfurnished,Shophouse,1200
+3,4,7 Makara,110,Semi-furnished,Shophouse,1300
+1,1,7 Makara,64,Semi-furnished,Shophouse,1300
+3,3,7 Makara,75.6,Unknown,Shophouse,1750
+2,5,7 Makara,68.9,Unfurnished,Shophouse,2000
+7,7,7 Makara,112,Unknown,Shophouse,2200
+5,3,7 Makara,332,Unknown,Shophouse,3500
+4,5,7 Makara,320,Unfurnished,Shophouse,4000
+8,16,7 Makara,300,Semi-furnished,Shophouse,4300
+5,3,7 Makara,383,Unknown,Shophouse,4500
+4,5,7 Makara,400,Unknown,House,2500
+6,5,7 Makara,160,Furnished,Villa,3300
+4,5,7 Makara,180,Unknown,Villa,2500
+1,1,Daun Penh,30,Furnished,Studio,200
+1,1,Daun Penh,40,Furnished,Apartment,250
+1,1,Daun Penh,57,Semi-furnished,Apartment,250
+1,1,Daun Penh,30,Furnished,Apartment,250
+1,1,Daun Penh,35,Furnished,Apartment,250
+1,1,Daun Penh,70,Furnished,Apartment,250
+1,1,Daun Penh,39,Furnished,Apartment,260
+1,1,Daun Penh,38,Furnished,Studio,260
+1,1,Daun Penh,50,Furnished,Apartment,270
+2,1,Daun Penh,50,Furnished,Apartment,270
+1,1,Daun Penh,48,Unknown,Apartment,280
+1,1,Daun Penh,50,Furnished,Apartment,280
+2,2,Daun Penh,100,Furnished,Apartment,300
+1,1,Daun Penh,30,Furnished,Apartment,300
+1,1,Daun Penh,40,Furnished,Apartment,300
+1,1,Daun Penh,30,Furnished,Condo,300
+1,1,Daun Penh,31,Furnished,Studio,300
+1,1,Daun Penh,64,Furnished,Apartment,300
+1,1,Daun Penh,48,Furnished,Apartment,300
+1,1,Daun Penh,30,Furnished,Apartment,300
+1,1,Daun Penh,30,Furnished,Apartment,300
+1,1,Daun Penh,35,Furnished,Apartment,300
+1,1,Daun Penh,63,Unknown,Flat House,180
+2,1,Daun Penh,96,Semi-furnished,Flat House,250
+1,1,Daun Penh,30,Furnished,House,250
+4,4,Daun Penh,37,Unknown,Flat House,250
+1,2,Daun Penh,90,Furnished,Flat House,250
+2,1,Daun Penh,50,Furnished,Flat House,250
+1,1,Daun Penh,45,Furnished,House,270
+1,1,Daun Penh,36,Furnished,House,270
+2,2,Daun Penh,50,Unknown,House,300
+12,12,Daun Penh,55,Furnished,Link House,3000
+4,3,Daun Penh,60.4,Unknown,Shophouse,1800
+1,1,Daun Penh,70,Furnished,Flat House,400
+2,2,Daun Penh,90,Furnished,House,550
+9,8,Daun Penh,234,Unknown,Link House,6000
+6,6,Daun Penh,289,Unknown,Shophouse,3000
+2,2,Daun Penh,64,Unknown,Shophouse,600
+1,1,Daun Penh,28,Unknown,Shophouse,550
+1,1,Daun Penh,60,Unknown,Shophouse,3000
+2,2,Daun Penh,122,Unknown,Shophouse,2500
+2,2,Daun Penh,108,Unknown,Shophouse,1100
+1,1,Daun Penh,39,Unfurnished,Shophouse,450
+1,2,Daun Penh,56,Unknown,Shophouse,500
+1,1,Daun Penh,64,Unknown,Shophouse,500
+2,2,Daun Penh,64,Unknown,Shophouse,500
+1,2,Daun Penh,64,Unknown,Shophouse,550
+3,5,Daun Penh,135,Unfurnished,Shophouse,600
+1,1,Daun Penh,84,Unknown,Shophouse,600
+2,3,Daun Penh,76,Unfurnished,Shophouse,600
+1,1,Daun Penh,63,Unfurnished,Shophouse,650
+3,2,Daun Penh,80,Unfurnished,Shophouse,700
+1,1,Meanchey,35,Furnished,Apartment,200
+1,1,Meanchey,49,Furnished,Studio,250
+1,1,Meanchey,46,Furnished,Apartment,250
+1,1,Meanchey,50,Furnished,Apartment,250
+1,1,Meanchey,46,Furnished,Apartment,250
+1,1,Meanchey,36,Furnished,Studio,250
+1,1,Meanchey,45,Furnished,Apartment,250
+1,1,Meanchey,55,Furnished,Apartment,250
+1,1,Meanchey,37,Furnished,Condo,260
+1,1,Meanchey,38,Unknown,Apartment,260
+1,1,Meanchey,30,Furnished,Serviced Apartment,270
+1,2,Meanchey,65,Furnished,Apartment,270
+1,1,Meanchey,60,Furnished,Apartment,280
+1,1,Meanchey,45,Furnished,Condo,280
+1,2,Meanchey,78,Furnished,Apartment,280
+1,2,Meanchey,80,Unknown,Condo,290
+1,1,Meanchey,30,Furnished,Condo,300
+1,1,Meanchey,33,Furnished,Condo,300
+2,2,Meanchey,100,Furnished,Apartment,300
+1,1,Meanchey,37,Furnished,Condo,300
+1,1,Meanchey,38,Furnished,Condo,300
+2,3,Meanchey,112,Semi-furnished,Condo,300
+1,1,Meanchey,35,Furnished,Apartment,300
+2,2,Meanchey,64,Unknown,Flat,250
+3,2,Meanchey,68.8,Unknown,Flat House,350
+5,4,Meanchey,202,Semi-furnished,Flat House,350
+5,4,Meanchey,64,Semi-furnished,House,400
+5,4,Meanchey,68.8,Unknown,House,450
+5,4,Meanchey,62,Furnished,Villa,550
+5,4,Meanchey,96,Unfurnished,Link House,600
+5,4,Meanchey,60,Furnished,Link House,600
+5,4,Meanchey,61,Furnished,House,600
+5,4,Meanchey,60,Unknown,Villa,700
+6,4,Meanchey,84,Furnished,Villa,1000
+7,6,Meanchey,102,Furnished,Villa,4000
+6,5,Meanchey,90,Furnished,Twin Villa,1500
+5,5,Meanchey,72,Furnished,Twin Villa,1660
+4,4,Meanchey,203,Unknown,Villa,1200
+7,6,Meanchey,195,Unfurnished,Villa,2300
+5,4,Meanchey,116,Unfurnished,Villa,900
+7,6,Meanchey,93.5,Furnished,Shophouse,1200
+6,5,Meanchey,67.2,Unknown,Shophouse,800
+4,2,Meanchey,88,Unknown,Shophouse,900
+5,3,Meanchey,90,Unknown,Shophouse,1200
+7,7,Meanchey,103.6,Unknown,Shophouse,1350
+7,6,Meanchey,93.5,Unknown,Shophouse,1400
+7,4,Meanchey,136,Unknown,Shophouse,1500
+5,4,Meanchey,93.5,Unfurnished,Shophouse,1500
+1,1,Por Sen Chey,60,Furnished,Serviced Apartment,350
+1,1,Por Sen Chey,44,Unknown,Studio,380
+1,1,Por Sen Chey,44,Unknown,Apartment,380
+1,1,Por Sen Chey,60,Unknown,Apartment,500
+1,1,Por Sen Chey,60,Unknown,Apartment,500
+1,1,Por Sen Chey,56,Furnished,Condo,500
+1,1,Por Sen Chey,58,Furnished,Condo,550
+1,1,Por Sen Chey,63,Furnished,Condo,550
+2,2,Por Sen Chey,99,Furnished,Condo,650
+2,2,Por Sen Chey,119,Furnished,Condo,650
+2,2,Por Sen Chey,110,Furnished,Condo,750
+1,2,Por Sen Chey,86.5,Unknown,Apartment,750
+2,2,Por Sen Chey,86.5,Furnished,Condo,800
+2,3,Por Sen Chey,115,Furnished,Condo,950
+2,3,Por Sen Chey,115,Furnished,Condo,1000
+3,3,Por Sen Chey,134,Furnished,Condo,1000
+2,3,Por Sen Chey,115,Unknown,Apartment,1100
+2,3,Por Sen Chey,115,Unknown,Apartment,1100
+2,3,Por Sen Chey,115,Furnished,Condo,1200
+4,3,Por Sen Chey,67.2,Furnished,Shophouse,300
+5,4,Por Sen Chey,64,Unknown,Flat House,320
+5,4,Por Sen Chey,56,Unknown,Twin Villa,450
+3,3,Por Sen Chey,50,Furnished,Link House,450
+8,7,Por Sen Chey,84,Semi-furnished,Shophouse,500
+4,3,Por Sen Chey,45.1,Semi-furnished,Link House,500
+5,4,Por Sen Chey,72,Furnished,Twin Villa,700
+3,4,Por Sen Chey,75.6,Unknown,House,700
+4,3,Por Sen Chey,43,Furnished,Link House,850
+5,4,Por Sen Chey,72,Unknown,Villa,850
+5,4,Por Sen Chey,72,Unknown,Villa,850
+5,4,Por Sen Chey,196,Unknown,House,880
+4,3,Por Sen Chey,43,Unknown,Villa,1000
+12,10,Por Sen Chey,134.4,Unknown,Shophouse,1400
+5,6,Por Sen Chey,85.5,Furnished,Villa,1400
+28,28,Por Sen Chey,252,Unknown,House,1500
+3,3,Por Sen Chey,90,Unknown,Shophouse,1500
+7,12,Por Sen Chey,128,Unknown,Flat,1800
+8,7,Por Sen Chey,182,Furnished,Villa,5500
+6,6,Por Sen Chey,108,Unknown,Villa,2150
+4,3,Por Sen Chey,88.4,Unknown,Shophouse,1800
+4,3,Prek Pnov,45,Semi-furnished,Link House,250
+4,3,Prek Pnov,45,Semi-furnished,Link House,300
+3,3,Prek Pnov,52.3,Unknown,Villa,300
+5,5,Prek Pnov,63.6,Unfurnished,Link House,500
+3,4,Prek Pnov,60,Unknown,Flat,1800
+10,8,Prek Pnov,134.4,Unknown,Shophouse,700
+1,1,Russey Keo,30,Furnished,Studio,250
+1,1,Russey Keo,38,Unknown,Condo,250
+1,1,Russey Keo,35,Furnished,Apartment,280
+2,2,Russey Keo,62,Unknown,Condo,300
+1,1,Russey Keo,35,Furnished,Condo,350
+1,1,Russey Keo,35,Furnished,Condo,350
+1,1,Russey Keo,35,Furnished,Condo,350
+1,1,Russey Keo,34,Furnished,Condo,350
+1,1,Russey Keo,34,Furnished,Condo,350
+1,1,Russey Keo,34,Furnished,Condo,350
+1,1,Russey Keo,32,Furnished,Condo,370
+1,1,Russey Keo,53,Furnished,Condo,400
+1,1,Russey Keo,53,Furnished,Apartment,400
+1,1,Russey Keo,34,Furnished,Condo,400
+1,1,Russey Keo,34,Furnished,Apartment,400
+1,1,Russey Keo,53,Furnished,Condo,420
+1,1,Russey Keo,77,Furnished,Condo,450
+1,1,Russey Keo,40,Furnished,Condo,450
+1,1,Russey Keo,34,Furnished,Apartment,450
+1,1,Russey Keo,60,Furnished,Condo,500
+2,2,Russey Keo,56,Furnished,Condo,500
+1,1,Russey Keo,81,Unknown,Condo,550
+1,1,Russey Keo,50,Furnished,Apartment,550
+2,3,Russey Keo,128,Furnished,Condo,650
+3,2,Russey Keo,36.7,Furnished,Link House,400
+4,5,Russey Keo,64,Unknown,Shophouse,400
+5,4,Russey Keo,64,Unknown,House,450
+3,2,Russey Keo,38,Unknown,Villa,450
+5,4,Russey Keo,64,Unfurnished,Shophouse,500
+6,4,Russey Keo,67.2,Semi-furnished,Shophouse,500
+4,3,Russey Keo,37.7,Furnished,Link House,500
+5,4,Russey Keo,115,Unknown,Shophouse,550
+5,4,Russey Keo,65.6,Unfurnished,Shophouse,550
+5,4,Russey Keo,60,Unknown,Villa,550
+5,4,Russey Keo,68.5,Furnished,Link House,580
+5,4,Russey Keo,85,Semi-furnished,Villa,600
+5,4,Russey Keo,65.6,Semi-furnished,Shophouse,600
+5,4,Russey Keo,80,Unknown,Flat,600
+5,3,Russey Keo,75,Unfurnished,Link House,600
+5,4,Russey Keo,68.5,Unknown,Villa,600
+6,5,Russey Keo,75.6,Unfurnished,House,650
+6,5,Russey Keo,67.2,Unfurnished,Shophouse,700
+3,3,Russey Keo,104,Unfurnished,Shophouse,700
+8,8,Russey Keo,144,Unknown,Shophouse,800
+5,4,Russey Keo,65.6,Unfurnished,Shophouse,900
+5,4,Russey Keo,72,Unknown,Villa,1000
+6,5,Russey Keo,120,Furnished,Villa,1200
+5,4,Russey Keo,72,Furnished,Villa,1400
+6,5,Russey Keo,67.2,Furnished,Shophouse,1000
+6,5,Russey Keo,67.2,Unfurnished,Shophouse,1000
+10,8,Russey Keo,70,Semi-furnished,Shophouse,1000
+5,4,Russey Keo,67.2,Unknown,Shophouse,1000
+5,4,Russey Keo,68,Semi-furnished,Shophouse,1000
+9,8,Russey Keo,150,Furnished,Shophouse,1000
+5,4,Russey Keo,67.2,Semi-furnished,Shophouse,1200
+1,1,Sen Sok,22,Furnished,Studio,200
+1,1,Sen Sok,32,Unknown,Apartment,230
+1,1,Sen Sok,35,Furnished,Apartment,250
+1,1,Sen Sok,40,Furnished,Apartment,250
+1,1,Sen Sok,35,Furnished,Condo,250
+1,1,Sen Sok,50,Furnished,Apartment,250
+1,1,Sen Sok,40,Furnished,Apartment,250
+1,1,Sen Sok,37,Furnished,Studio,250
+1,1,Sen Sok,40,Furnished,Apartment,250
+1,1,Sen Sok,36,Unknown,Studio,250
+1,1,Sen Sok,26,Furnished,Apartment,250
+1,1,Sen Sok,25,Furnished,Studio,250
+1,1,Sen Sok,35,Furnished,Apartment,250
+1,1,Sen Sok,30,Furnished,Apartment,250
+1,1,Sen Sok,30,Furnished,Apartment,250
+1,1,Sen Sok,36,Unknown,Condo,260
+1,1,Sen Sok,40,Furnished,Apartment,260
+1,1,Sen Sok,45,Furnished,Apartment,260
+1,1,Sen Sok,36,Unknown,Apartment,265
+2,2,Sen Sok,114,Furnished,Apartment,1200
+2,2,Sen Sok,90,Furnished,Apartment,1200
+1,1,Sen Sok,60,Furnished,Apartment,750
+3,3,Sen Sok,110,Furnished,Apartment,900
+3,3,Sen Sok,160,Furnished,Apartment,1400
+1,2,Sen Sok,79,Furnished,Condo,700
+1,1,Sen Sok,52.4,Furnished,Condo,400
+1,1,Sen Sok,52.3,Furnished,Condo,400
+2,2,Sen Sok,52,Furnished,Condo,600
+5,4,Sen Sok,78,Unknown,House,350
+3,6,Sen Sok,56,Semi-furnished,Shophouse,400
+5,4,Sen Sok,50,Unknown,Villa,400
+3,3,Sen Sok,300,Semi-furnished,House,400
+5,4,Sen Sok,72,Unknown,House,500
+5,4,Sen Sok,72,Unfurnished,Flat House,500
+4,3,Sen Sok,50,Unknown,House,500
+5,4,Sen Sok,72,Semi-furnished,Flat,500
+5,4,Sen Sok,67.2,Semi-furnished,Flat House,500
+4,3,Sen Sok,96,Unknown,Villa,500
+5,4,Sen Sok,64,Semi-furnished,Shophouse,550
+4,3,Sen Sok,36.7,Unknown,Villa,550
+5,4,Sen Sok,78,Unknown,Villa,570
+5,4,Sen Sok,72,Furnished,Twin Villa,900
+6,5,Sen Sok,280,Unknown,House,800
+6,3,Sen Sok,72.8,Furnished,Link House,700
+6,4,Sen Sok,72.8,Semi-furnished,Link House,800
+5,4,Sen Sok,72.8,Furnished,Link House,1000
+6,4,Sen Sok,60,Furnished,House,750
+7,5,Sen Sok,128,Unknown,Shophouse,1700
+5,4,Sen Sok,90.2,Unknown,Shophouse,600
+5,4,Sen Sok,60,Furnished,Shophouse,600
+5,4,Sen Sok,64,Unknown,Shophouse,600
+5,4,Sen Sok,64,Furnished,Shophouse,600
+5,4,Sen Sok,72,Unknown,Shophouse,600
+1,1,Toul Kork,42,Furnished,Condo,200
+1,1,Toul Kork,35,Semi-furnished,Apartment,220
+1,1,Toul Kork,30,Furnished,Studio,250
+1,1,Toul Kork,25,Furnished,Apartment,250
+1,1,Toul Kork,52,Unknown,Apartment,250
+1,1,Toul Kork,35.6,Furnished,Studio,250
+1,1,Toul Kork,35,Furnished,Studio,250
+1,1,Toul Kork,35,Furnished,Studio,250
+1,1,Toul Kork,29,Furnished,Condo,250
+1,1,Toul Kork,35,Furnished,Apartment,250
+1,1,Toul Kork,35,Furnished,Apartment,250
+1,1,Toul Kork,19,Unknown,Condo,250
+1,1,Toul Kork,35,Furnished,Condo,250
+1,1,Toul Kork,35,Furnished,Condo,250
+1,1,Toul Kork,35,Furnished,Studio,250
+1,1,Toul Kork,35,Furnished,Apartment,250
+1,1,Toul Kork,28.5,Furnished,Apartment,280
+1,1,Toul Kork,32,Furnished,Apartment,280
+1,1,Toul Kork,40,Furnished,Apartment,280
+1,1,Toul Kork,30,Furnished,Apartment,280
+1,1,Toul Kork,30,Furnished,Apartment,280
+1,1,Toul Kork,28,Furnished,Apartment,280
+1,1,Toul Kork,28,Furnished,Studio,299
+2,2,Toul Kork,138.4,Furnished,Condo,600
+2,2,Toul Kork,90,Furnished,Apartment,700
+1,1,Toul Kork,50,Furnished,Apartment,500
+2,2,Toul Kork,112,Furnished,Serviced Apartment,1400
+1,2,Toul Kork,50,Furnished,Condo,450
+1,2,Toul Kork,126,Unfurnished,House,300
+2,2,Toul Kork,48,Unknown,Shophouse,400
+5,4,Toul Kork,64,Unfurnished,Flat House,450
+5,2,Toul Kork,80,Unknown,Shophouse,450
+1,2,Toul Kork,84,Unknown,Shophouse,550
+5,4,Toul Kork,44,Unknown,Shophouse,600
+3,5,Toul Kork,60,Unknown,House,650
+4,4,Toul Kork,117.6,Unknown,House,700
+1,1,Toul Kork,60,Unknown,Shophouse,700
+5,6,Toul Kork,66,Unfurnished,Shophouse,700
+1,1,Toul Kork,42.8,Unknown,Shophouse,900
+4,3,Toul Kork,62,Unknown,Shophouse,1200
+4,3,Toul Kork,179.4,Semi-furnished,Villa,3000
+5,16,Toul Kork,500,Unknown,Shophouse,3500
+7,9,Toul Kork,288,Furnished,Villa,4500
+4,4,Toul Kork,470,Furnished,Villa,1800
+4,4,Toul Kork,207,Semi-furnished,Villa,1200
+4,4,Toul Kork,78,Furnished,Villa,1500
+4,5,Toul Kork,470,Furnished,Villa,2500
+3,3,Toul Kork,137.5,Unknown,Villa,1200
+10,8,Toul Kork,94.5,Unknown,House,1300
+6,6,Toul Kork,67.5,Unknown,Flat,1200
+11,10,Toul Kork,84,Unknown,Flat,1500
